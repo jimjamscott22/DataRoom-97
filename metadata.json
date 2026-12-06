@@ -1,0 +1,6 @@
+{
+  "name": "DATAROOM 97",
+  "description": "A first-person 3D Backrooms-inspired infinite data-center labyrinth experienced through a 1990s Hi8 VHS camcorder with spatial soundscapes and flickering server aisles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-osd: 'VT323', 'IBM Plex Mono', monospace;
+    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+    --font-ui: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #06080b;
+    font-family: var(--font-ui);
+    touch-action: none;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+}
+
+.font-osd {
+  font-family: var(--font-osd);
+  font-variant-numeric: tabular-nums;
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Lightweight CSS scanline + CRT vignette layer (works alongside WebGL shader and on software GL) */
+.vhs-scanlines {
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0) 0px,
+    rgba(0, 0, 0, 0) 2px,
+    rgba(0, 0, 0, 0.22) 3px,
+    rgba(0, 0, 0, 0.22) 4px
+  );
+}
+
+.vhs-vignette {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(0, 0, 0, 0) 54%,
+    rgba(0, 0, 0, 0.45) 86%,
+    rgba(0, 0, 0, 0.85) 100%
+  );
+}
+
+.vhs-osd-shadow {
+  text-shadow:
+    1px 1px 0 rgba(0, 0, 0, 0.92),
+    -1px 0 0 rgba(255, 45, 45, 0.22),
+    1px 0 0 rgba(50, 220, 255, 0.22);
+}
+
+.vhs-osd-nightshot {
+  text-shadow:
+    1px 1px 0 rgba(0, 20, 4, 0.95),
+    0 0 8px rgba(74, 222, 128, 0.45);
+}
